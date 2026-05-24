@@ -1,0 +1,28 @@
+[gd_scene load_steps=9 format=3 uid="uid://deric3sfdfddx"]
+
+[ext_resource type="Script" path="res://scenes/challenge.gd" id="1_challenge"]
+[ext_resource type="Shader" path="res://assets/shaders/noir_bg.gdshader" id="2_shader_noir"]
+[ext_resource type="Shader" path="res://assets/shaders/amber_bg.gdshader" id="3_shader_amber"]
+[ext_resource type="Shader" path="res://assets/shaders/frost_bg.gdshader" id="9_shader_frost"]
+[ext_resource type="FontFile" path="res://assets/fonts/CormorantSC-Regular.ttf" id="4_csc_r"]
+[ext_resource type="FontFile" path="res://assets/fonts/CormorantSC-SemiBold.ttf" id="5_csc_sb"]
+[ext_resource type="FontFile" path="res://assets/fonts/YesevaOne-Regular.ttf" id="6_yo"]
+[ext_resource type="FontFile" path="res://assets/fonts/CormorantGaramond-Regular.ttf" id="7_cg_r"]
+[ext_resource type="FontFile" path="res://assets/fonts/CormorantGaramond-Italic.ttf" id="8_cg_i"]
+
+[node name="Challenge" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_challenge")
+font_caps = ExtResource("4_csc_r")
+font_caps_bold = ExtResource("5_csc_sb")
+font_display = ExtResource("6_yo")
+font_body = ExtResource("7_cg_r")
+font_italic = ExtResource("8_cg_i")
+bg_shader_noir = ExtResource("2_shader_noir")
+bg_shader_amber = ExtResource("3_shader_amber")
+bg_shader_frost = ExtResource("9_shader_frost")

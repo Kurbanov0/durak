@@ -1,0 +1,8 @@
+
+=== run started 2026-05-15 16:16:03 args={'iters': 3, 'games_per_iter': 16, 'lr': 0.0003, 'gamma': 0.99, 'gae_lambda': 0.95, 'ppo_epochs': 4, 'minibatch_size': 512, 'entropy_coef': 0.02, 'hidden': 256, 'n_layers': 3, 'league_capacity': 6, 'league_prob': 0.5, 'snapshot_every': 100, 'eval_every': 1, 'eval_games': 40, 'seed': 0, 'ckpt_dir': 'checkpoints_smoke', 'resume': None} ===
+iter    1 | games=16 steps=  797 | ret=+0.572 | pi_loss=-0.0321 v_loss=0.0917 H=0.938 kl=+0.0141 clip=0.21 | 1.0s
+  eval | vs_random_winrate=0.050 vs_heuristic_winrate=0.000
+iter    2 | games=16 steps=  887 | ret=+0.375 | pi_loss=-0.0144 v_loss=0.0850 H=0.820 kl=+0.0123 clip=0.12 | 1.4s
+  eval | vs_random_winrate=0.250 vs_heuristic_winrate=0.000
+iter    3 | games=16 steps=  891 | ret=+0.264 | pi_loss=-0.0053 v_loss=0.0939 H=0.846 kl=+0.0091 clip=0.12 | 1.4s
+  eval | vs_random_winrate=0.500 vs_heuristic_winrate=0.050
